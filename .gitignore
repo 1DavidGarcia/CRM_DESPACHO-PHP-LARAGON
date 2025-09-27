@@ -1,0 +1,14 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuración sensible
+conexion.php
+
+# IDEs
+.vscode/
+.idea/
